@@ -1,0 +1,96 @@
+<svg width="644pt" height="696pt"
+ viewBox="0.00 0.00 643.68 695.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 679.84)">
+<title>diagram</title>
+<polygon fill="white" stroke="transparent" points="-15.84,15.84 -15.84,-679.84 627.84,-679.84 627.84,15.84 -15.84,15.84"/>
+<g id="clust1" class="cluster">
+<title>cluster_Actor_update</title>
+<path fill="#fff3e0" stroke="#ff9800" d="M242,-164C242,-164 592,-164 592,-164 598,-164 604,-170 604,-176 604,-176 604,-394 604,-394 604,-400 598,-406 592,-406 592,-406 242,-406 242,-406 236,-406 230,-400 230,-394 230,-394 230,-176 230,-176 230,-170 236,-164 242,-164"/>
+<text text-anchor="middle" x="417" y="-390.8" font-family="DejaVu Sans" font-size="14.00">Cập nhật Actor (mất mát chính sách)</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_Critic_update</title>
+<path fill="#e3f2fd" stroke="#2196f3" d="M308,-435C308,-435 526,-435 526,-435 532,-435 538,-441 538,-447 538,-447 538,-644 538,-644 538,-650 532,-656 526,-656 526,-656 308,-656 308,-656 302,-656 296,-650 296,-644 296,-644 296,-447 296,-447 296,-441 302,-435 308,-435"/>
+<text text-anchor="middle" x="417" y="-640.8" font-family="DejaVu Sans" font-size="14.00">Cập nhật Critic (mất mát giá trị)</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_Exploration</title>
+<path fill="#e8f5e9" stroke="#4caf50" d="M20,-8C20,-8 210,-8 210,-8 216,-8 222,-14 222,-20 222,-20 222,-227 222,-227 222,-233 216,-239 210,-239 210,-239 20,-239 20,-239 14,-239 8,-233 8,-227 8,-227 8,-20 8,-20 8,-14 14,-8 20,-8"/>
+<text text-anchor="middle" x="115" y="-223.8" font-family="DejaVu Sans" font-size="14.00">Khám phá (thưởng entropy)</text>
+</g>
+<!-- A1 -->
+<g id="node1" class="node">
+<title>A1</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M531,-375C531,-375 303,-375 303,-375 297,-375 291,-369 291,-363 291,-363 291,-351 291,-351 291,-345 297,-339 303,-339 303,-339 531,-339 531,-339 537,-339 543,-345 543,-351 543,-351 543,-363 543,-363 543,-369 537,-375 531,-375"/>
+<text text-anchor="middle" x="417" y="-354.2" font-family="DejaVu Sans" font-size="11.00">L^CLIP: Mục tiêu thay thế có cắt ngưỡng</text>
+</g>
+<!-- A2 -->
+<g id="node2" class="node">
+<title>A2</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M583.5,-302C583.5,-302 250.5,-302 250.5,-302 244.5,-302 238.5,-296 238.5,-290 238.5,-290 238.5,-278 238.5,-278 238.5,-272 244.5,-266 250.5,-266 250.5,-266 583.5,-266 583.5,-266 589.5,-266 595.5,-272 595.5,-278 595.5,-278 595.5,-290 595.5,-290 595.5,-296 589.5,-302 583.5,-302"/>
+<text text-anchor="middle" x="417" y="-281.2" font-family="DejaVu Sans" font-size="11.00">Tăng xác suất hành động tốt, giảm xác suất hành động xấu</text>
+</g>
+<!-- A1&#45;&gt;A2 -->
+<!-- A3 -->
+<g id="node3" class="node">
+<title>A3</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M513,-208C513,-208 273,-208 273,-208 267,-208 261,-202 261,-196 261,-196 261,-184 261,-184 261,-178 267,-172 273,-172 273,-172 513,-172 513,-172 519,-172 525,-178 525,-184 525,-184 525,-196 525,-196 525,-202 519,-208 513,-208"/>
+<text text-anchor="middle" x="393" y="-187.2" font-family="DejaVu Sans" font-size="11.00">Cắt ngưỡng để giới hạn độ lớn của thay đổi</text>
+</g>
+<!-- A2&#45;&gt;A3 -->
+<!-- E2 -->
+<g id="node8" class="node">
+<title>E2</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M180.5,-125C180.5,-125 61.5,-125 61.5,-125 55.5,-125 49.5,-119 49.5,-113 49.5,-113 49.5,-101 49.5,-101 49.5,-95 55.5,-89 61.5,-89 61.5,-89 180.5,-89 180.5,-89 186.5,-89 192.5,-95 192.5,-101 192.5,-101 192.5,-113 192.5,-113 192.5,-119 186.5,-125 180.5,-125"/>
+<text text-anchor="middle" x="121" y="-104.2" font-family="DejaVu Sans" font-size="11.00">Tránh hội tụ quá sớm</text>
+</g>
+<!-- A3&#45;&gt;E2 -->
+<g id="edge2" class="edge">
+<title>A3&#45;&gt;E2</title>
+<path fill="none" stroke="#476270" d="M335.65,-171.92C292.52,-159.08 233.32,-141.45 188.01,-127.96"/>
+<polygon fill="#476270" stroke="#476270" points="188.86,-124.56 178.27,-125.06 186.86,-131.26 188.86,-124.56"/>
+<text text-anchor="middle" x="319.5" y="-146" font-family="DejaVu Sans" font-size="10.00">&quot;Giới hạn thay đổi&quot;</text>
+</g>
+<!-- C1 -->
+<g id="node4" class="node">
+<title>C1</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M518,-625C518,-625 316,-625 316,-625 310,-625 304,-619 304,-613 304,-613 304,-601 304,-601 304,-595 310,-589 316,-589 316,-589 518,-589 518,-589 524,-589 530,-595 530,-601 530,-601 530,-613 530,-613 530,-619 524,-625 518,-625"/>
+<text text-anchor="middle" x="417" y="-604.2" font-family="DejaVu Sans" font-size="11.00">L^VF: Sai số bình phương trung bình</text>
+</g>
+<!-- C2 -->
+<g id="node5" class="node">
+<title>C2</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M499.5,-552C499.5,-552 334.5,-552 334.5,-552 328.5,-552 322.5,-546 322.5,-540 322.5,-540 322.5,-528 322.5,-528 322.5,-522 328.5,-516 334.5,-516 334.5,-516 499.5,-516 499.5,-516 505.5,-516 511.5,-522 511.5,-528 511.5,-528 511.5,-540 511.5,-540 511.5,-546 505.5,-552 499.5,-552"/>
+<text text-anchor="middle" x="417" y="-531.2" font-family="DejaVu Sans" font-size="11.00">Đưa V(s) tiến gần lợi tức thực</text>
+</g>
+<!-- C1&#45;&gt;C2 -->
+<!-- C3 -->
+<g id="node6" class="node">
+<title>C3</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M494.5,-479C494.5,-479 339.5,-479 339.5,-479 333.5,-479 327.5,-473 327.5,-467 327.5,-467 327.5,-455 327.5,-455 327.5,-449 333.5,-443 339.5,-443 339.5,-443 494.5,-443 494.5,-443 500.5,-443 506.5,-449 506.5,-455 506.5,-455 506.5,-467 506.5,-467 506.5,-473 500.5,-479 494.5,-479"/>
+<text text-anchor="middle" x="417" y="-458.2" font-family="DejaVu Sans" font-size="11.00">Cung cấp A_t chính xác hơn</text>
+</g>
+<!-- C2&#45;&gt;C3 -->
+<!-- C3&#45;&gt;A1 -->
+<g id="edge1" class="edge">
+<title>C3&#45;&gt;A1</title>
+<path fill="none" stroke="#476270" d="M417,-442.7C417,-426.92 417,-403.36 417,-385.09"/>
+<polygon fill="#476270" stroke="#476270" points="420.5,-385.05 417,-375.05 413.5,-385.05 420.5,-385.05"/>
+<text text-anchor="middle" x="465" y="-417" font-family="DejaVu Sans" font-size="10.00">&quot;A_t chính xác hơn&quot;</text>
+</g>
+<!-- E1 -->
+<g id="node7" class="node">
+<title>E1</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M202,-208C202,-208 28,-208 28,-208 22,-208 16,-202 16,-196 16,-196 16,-184 16,-184 16,-178 22,-172 28,-172 28,-172 202,-172 202,-172 208,-172 214,-178 214,-184 214,-184 214,-196 214,-196 214,-202 208,-208 202,-208"/>
+<text text-anchor="middle" x="115" y="-187.2" font-family="DejaVu Sans" font-size="11.00">H[π_θ]: Entropy của chính sách</text>
+</g>
+<!-- E1&#45;&gt;E2 -->
+<!-- E3 -->
+<g id="node9" class="node">
+<title>E3</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M197.5,-52C197.5,-52 44.5,-52 44.5,-52 38.5,-52 32.5,-46 32.5,-40 32.5,-40 32.5,-28 32.5,-28 32.5,-22 38.5,-16 44.5,-16 44.5,-16 197.5,-16 197.5,-16 203.5,-16 209.5,-22 209.5,-28 209.5,-28 209.5,-40 209.5,-40 209.5,-46 203.5,-52 197.5,-52"/>
+<text text-anchor="middle" x="121" y="-31.2" font-family="DejaVu Sans" font-size="11.00">Giữ cho hành động đa dạng</text>
+</g>
+<!-- E2&#45;&gt;E3 -->
+</g>
+</svg>

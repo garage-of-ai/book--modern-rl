@@ -1,0 +1,37 @@
+<svg width="846pt" height="68pt"
+ viewBox="0.00 0.00 845.68 67.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 51.84)">
+<title>diagram</title>
+<polygon fill="white" stroke="transparent" points="-15.84,15.84 -15.84,-51.84 829.84,-51.84 829.84,15.84 -15.84,15.84"/>
+<!-- S -->
+<g id="node1" class="node">
+<title>S</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M142,-36C142,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 142,0 142,0 148,0 154,-6 154,-12 154,-12 154,-24 154,-24 154,-30 148,-36 142,-36"/>
+<text text-anchor="middle" x="77" y="-15.2" font-family="DejaVu Sans" font-size="11.00">Quan sát trạng thái s_t</text>
+</g>
+<!-- P -->
+<g id="node2" class="node">
+<title>P</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M376,-36C376,-36 202,-36 202,-36 196,-36 190,-30 190,-24 190,-24 190,-12 190,-12 190,-6 196,0 202,0 202,0 376,0 376,0 382,0 388,-6 388,-12 388,-12 388,-24 388,-24 388,-30 382,-36 376,-36"/>
+<text text-anchor="middle" x="289" y="-15.2" font-family="DejaVu Sans" font-size="11.00">Chính sách chọn hành động a_t</text>
+</g>
+<!-- S&#45;&gt;P -->
+<g id="edge1" class="edge">
+<title>S&#45;&gt;P</title>
+<path fill="none" stroke="#476270" d="M154.11,-18C162.46,-18 171.08,-18 179.73,-18"/>
+<polygon fill="#476270" stroke="#476270" points="179.88,-21.5 189.88,-18 179.88,-14.5 179.88,-21.5"/>
+</g>
+<!-- E -->
+<g id="node3" class="node">
+<title>E</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M802,-36C802,-36 436,-36 436,-36 430,-36 424,-30 424,-24 424,-24 424,-12 424,-12 424,-6 430,0 436,0 436,0 802,0 802,0 808,0 814,-6 814,-12 814,-12 814,-24 814,-24 814,-30 808,-36 802,-36"/>
+<text text-anchor="middle" x="619" y="-15.2" font-family="DejaVu Sans" font-size="11.00">Môi trường trả về phần thưởng r_t và trạng thái tiếp theo s_{t+1}</text>
+</g>
+<!-- P&#45;&gt;E -->
+<g id="edge2" class="edge">
+<title>P&#45;&gt;E</title>
+<path fill="none" stroke="#476270" d="M388.41,-18C396.62,-18 405.08,-18 413.71,-18"/>
+<polygon fill="#476270" stroke="#476270" points="413.9,-21.5 423.9,-18 413.9,-14.5 413.9,-21.5"/>
+</g>
+</g>
+</svg>

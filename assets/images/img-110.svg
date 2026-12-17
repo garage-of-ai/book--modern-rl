@@ -1,0 +1,59 @@
+<svg width="1183pt" height="98pt"
+ viewBox="0.00 0.00 1182.68 97.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 81.84)">
+<title>diagram</title>
+<polygon fill="white" stroke="transparent" points="-15.84,15.84 -15.84,-81.84 1166.84,-81.84 1166.84,15.84 -15.84,15.84"/>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M160,-36C160,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 160,0 160,0 166,0 172,-6 172,-12 172,-12 172,-24 172,-24 172,-30 166,-36 160,-36"/>
+<text text-anchor="middle" x="86" y="-15.2" font-family="DejaVu Sans" font-size="11.00">Mạng chính sách và giá trị</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M586,-66C586,-66 468,-66 468,-66 462,-66 456,-60 456,-54 456,-54 456,-42 456,-42 456,-36 462,-30 468,-30 468,-30 586,-30 586,-30 592,-30 598,-36 598,-42 598,-42 598,-54 598,-54 598,-60 592,-66 586,-66"/>
+<text text-anchor="middle" x="527" y="-45.2" font-family="DejaVu Sans" font-size="11.00">Tìm kiếm bằng MCTS</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#476270" d="M172.16,-23.82C251.27,-29.23 368.2,-37.22 445.7,-42.51"/>
+<polygon fill="#476270" stroke="#476270" points="445.68,-46.02 455.9,-43.21 446.16,-39.04 445.68,-46.02"/>
+<text text-anchor="middle" x="314" y="-44" font-family="DejaVu Sans" font-size="10.00">Cung cấp xác suất tiên nghiệm và ước lượng giá trị</text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M868,-66C868,-66 782,-66 782,-66 776,-66 770,-60 770,-54 770,-54 770,-42 770,-42 770,-36 776,-30 782,-30 782,-30 868,-30 868,-30 874,-30 880,-36 880,-42 880,-42 880,-54 880,-54 880,-60 874,-66 868,-66"/>
+<text text-anchor="middle" x="825" y="-45.2" font-family="DejaVu Sans" font-size="11.00">Các ván tự đấu</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#476270" d="M598.15,-48C647.04,-48 711.79,-48 759.42,-48"/>
+<polygon fill="#476270" stroke="#476270" points="759.61,-51.5 769.61,-48 759.61,-44.5 759.61,-51.5"/>
+<text text-anchor="middle" x="684" y="-51" font-family="DejaVu Sans" font-size="10.00">Sinh chính sách đã cải thiện</text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M1139,-36C1139,-36 1040,-36 1040,-36 1034,-36 1028,-30 1028,-24 1028,-24 1028,-12 1028,-12 1028,-6 1034,0 1040,0 1040,0 1139,0 1139,0 1145,0 1151,-6 1151,-12 1151,-12 1151,-24 1151,-24 1151,-30 1145,-36 1139,-36"/>
+<text text-anchor="middle" x="1089.5" y="-15.2" font-family="DejaVu Sans" font-size="11.00">Huấn luyện mạng</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#476270" d="M880.07,-41.82C919.81,-37.28 974.19,-31.06 1017.44,-26.12"/>
+<polygon fill="#476270" stroke="#476270" points="1018.07,-29.57 1027.61,-24.96 1017.28,-22.62 1018.07,-29.57"/>
+<text text-anchor="middle" x="954" y="-42" font-family="DejaVu Sans" font-size="10.00">Tạo dữ liệu huấn luyện</text>
+</g>
+<!-- D&#45;&gt;A -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;A</title>
+<path fill="none" stroke="#476270" d="M1027.81,-18C859.6,-18 386.41,-18 182.48,-18"/>
+<polygon fill="#476270" stroke="#476270" points="182.39,-14.5 172.39,-18 182.39,-21.5 182.39,-14.5"/>
+<text text-anchor="middle" x="684" y="-21" font-family="DejaVu Sans" font-size="10.00">Cập nhật tham số</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,194 @@
+<svg width="748pt" height="707pt"
+ viewBox="0.00 0.00 747.70 706.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 690.84)">
+<title>diagram</title>
+<polygon fill="white" stroke="transparent" points="-15.84,15.84 -15.84,-690.84 731.86,-690.84 731.86,15.84 -15.84,15.84"/>
+<g id="clust1" class="cluster">
+<title>cluster_models</title>
+<path fill="white" stroke="black" d="M299.52,-284C299.52,-284 550.52,-284 550.52,-284 556.52,-284 562.52,-290 562.52,-296 562.52,-296 562.52,-619 562.52,-619 562.52,-625 556.52,-631 550.52,-631 550.52,-631 299.52,-631 299.52,-631 293.52,-631 287.52,-625 287.52,-619 287.52,-619 287.52,-296 287.52,-296 287.52,-290 293.52,-284 299.52,-284"/>
+<text text-anchor="middle" x="425.02" y="-615.8" font-family="DejaVu Sans" font-size="14.00">PPO&#45;LLM: Bốn mô hình chạy cùng lúc</text>
+</g>
+<!-- Prompt -->
+<g id="node1" class="node">
+<title>Prompt</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M306.52,-675C306.52,-675 112.52,-675 112.52,-675 106.52,-675 100.52,-669 100.52,-663 100.52,-663 100.52,-651 100.52,-651 100.52,-645 106.52,-639 112.52,-639 112.52,-639 306.52,-639 306.52,-639 312.52,-639 318.52,-645 318.52,-651 318.52,-651 318.52,-663 318.52,-663 318.52,-669 312.52,-675 306.52,-675"/>
+<text text-anchor="middle" x="209.52" y="-654.2" font-family="DejaVu Sans" font-size="11.00">Đầu vào: câu hỏi của người dùng x</text>
+</g>
+<!-- Actor -->
+<g id="node9" class="node">
+<title>Actor</title>
+<path fill="#fff3e0" stroke="#f57c00" d="M486.02,-600C486.02,-600 307.02,-600 307.02,-600 301.02,-600 295.02,-594 295.02,-588 295.02,-588 295.02,-562 295.02,-562 295.02,-556 301.02,-550 307.02,-550 307.02,-550 486.02,-550 486.02,-550 492.02,-550 498.02,-556 498.02,-562 498.02,-562 498.02,-588 498.02,-588 498.02,-594 492.02,-600 486.02,-600"/>
+<text text-anchor="middle" x="396.52" y="-584.2" font-family="DejaVu Sans" font-size="11.00">Actor</text>
+<text text-anchor="middle" x="396.52" y="-572.2" font-family="DejaVu Sans" font-size="11.00">Mô hình ngôn ngữ</text>
+<text text-anchor="middle" x="396.52" y="-560.2" font-family="DejaVu Sans" font-size="11.00">Sinh câu trả lời (chính sách π_θ)</text>
+</g>
+<!-- Prompt&#45;&gt;Actor -->
+<g id="edge1" class="edge">
+<title>Prompt&#45;&gt;Actor</title>
+<path fill="none" stroke="#476270" d="M249.63,-638.84C273.25,-628.73 303.7,-615.71 330.74,-604.14"/>
+<polygon fill="#476270" stroke="#476270" points="332.34,-607.26 340.15,-600.11 329.58,-600.83 332.34,-607.26"/>
+</g>
+<!-- Critic -->
+<g id="node10" class="node">
+<title>Critic</title>
+<path fill="#e3f2fd" stroke="#1976d2" d="M485.02,-514C485.02,-514 348.02,-514 348.02,-514 342.02,-514 336.02,-508 336.02,-502 336.02,-502 336.02,-476 336.02,-476 336.02,-470 342.02,-464 348.02,-464 348.02,-464 485.02,-464 485.02,-464 491.02,-464 497.02,-470 497.02,-476 497.02,-476 497.02,-502 497.02,-502 497.02,-508 491.02,-514 485.02,-514"/>
+<text text-anchor="middle" x="416.52" y="-498.2" font-family="DejaVu Sans" font-size="11.00">Critic</text>
+<text text-anchor="middle" x="416.52" y="-486.2" font-family="DejaVu Sans" font-size="11.00">Mô hình giá trị</text>
+<text text-anchor="middle" x="416.52" y="-474.2" font-family="DejaVu Sans" font-size="11.00">Đánh giá câu trả lời V(s)</text>
+</g>
+<!-- Prompt&#45;&gt;Critic -->
+<g id="edge7" class="edge">
+<title>Prompt&#45;&gt;Critic</title>
+<path fill="none" stroke="#476270" d="M318.56,-653.9C398.26,-651.2 494.6,-645.04 507.52,-631 531.89,-604.5 524.59,-581.7 507.52,-550 501.02,-537.93 490.92,-527.89 479.77,-519.7"/>
+<polygon fill="#476270" stroke="#476270" points="481.73,-516.8 471.5,-514.05 477.78,-522.58 481.73,-516.8"/>
+</g>
+<!-- Ref -->
+<g id="node11" class="node">
+<title>Ref</title>
+<path fill="#f3e5f5" stroke="#7b1fa2" d="M525.52,-428C525.52,-428 307.52,-428 307.52,-428 301.52,-428 295.52,-422 295.52,-416 295.52,-416 295.52,-390 295.52,-390 295.52,-384 301.52,-378 307.52,-378 307.52,-378 525.52,-378 525.52,-378 531.52,-378 537.52,-384 537.52,-390 537.52,-390 537.52,-416 537.52,-416 537.52,-422 531.52,-428 525.52,-428"/>
+<text text-anchor="middle" x="416.52" y="-412.2" font-family="DejaVu Sans" font-size="11.00">Reference</text>
+<text text-anchor="middle" x="416.52" y="-400.2" font-family="DejaVu Sans" font-size="11.00">Mô hình tham chiếu</text>
+<text text-anchor="middle" x="416.52" y="-388.2" font-family="DejaVu Sans" font-size="11.00">Giữ chính sách không lệch quá xa π_ref</text>
+</g>
+<!-- Prompt&#45;&gt;Ref -->
+<g id="edge8" class="edge">
+<title>Prompt&#45;&gt;Ref</title>
+<path fill="none" stroke="#476270" d="M174.6,-638.89C110.85,-605.46 -12.93,-529.06 42.52,-464 73.57,-427.57 190.28,-413.17 285.17,-407.52"/>
+<polygon fill="#476270" stroke="#476270" points="285.37,-411.02 295.15,-406.96 284.97,-404.03 285.37,-411.02"/>
+</g>
+<!-- RM -->
+<g id="node12" class="node">
+<title>RM</title>
+<path fill="#fce4ec" stroke="#c62828" d="M467.02,-342C467.02,-342 308.02,-342 308.02,-342 302.02,-342 296.02,-336 296.02,-330 296.02,-330 296.02,-304 296.02,-304 296.02,-298 302.02,-292 308.02,-292 308.02,-292 467.02,-292 467.02,-292 473.02,-292 479.02,-298 479.02,-304 479.02,-304 479.02,-330 479.02,-330 479.02,-336 473.02,-342 467.02,-342"/>
+<text text-anchor="middle" x="387.52" y="-326.2" font-family="DejaVu Sans" font-size="11.00">Reward Model</text>
+<text text-anchor="middle" x="387.52" y="-314.2" font-family="DejaVu Sans" font-size="11.00">Mô hình phần thưởng</text>
+<text text-anchor="middle" x="387.52" y="-302.2" font-family="DejaVu Sans" font-size="11.00">Chấm điểm câu trả lời r(x,y)</text>
+</g>
+<!-- Prompt&#45;&gt;RM -->
+<g id="edge6" class="edge">
+<title>Prompt&#45;&gt;RM</title>
+<path fill="none" stroke="#476270" d="M100.33,-648.39C77.12,-644.69 57.03,-639.18 48.52,-631 -5.51,-579.09 -15.63,-526.61 25.52,-464 82.26,-377.66 199.82,-342.38 285.62,-327.96"/>
+<polygon fill="#476270" stroke="#476270" points="286.34,-331.39 295.66,-326.34 285.23,-324.48 286.34,-331.39"/>
+</g>
+<!-- Response -->
+<g id="node2" class="node">
+<title>Response</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M267.52,-507C267.52,-507 63.52,-507 63.52,-507 57.52,-507 51.52,-501 51.52,-495 51.52,-495 51.52,-483 51.52,-483 51.52,-477 57.52,-471 63.52,-471 63.52,-471 267.52,-471 267.52,-471 273.52,-471 279.52,-477 279.52,-483 279.52,-483 279.52,-495 279.52,-495 279.52,-501 273.52,-507 267.52,-507"/>
+<text text-anchor="middle" x="165.52" y="-486.2" font-family="DejaVu Sans" font-size="11.00">Đầu ra: câu trả lời do mô hình sinh y</text>
+</g>
+<!-- Response&#45;&gt;Critic -->
+<g id="edge4" class="edge">
+<title>Response&#45;&gt;Critic</title>
+<path fill="none" stroke="#476270" d="M279.74,-489C295.08,-489 310.42,-489 325.76,-489"/>
+<polygon fill="#476270" stroke="#476270" points="325.84,-492.5 335.84,-489 325.84,-485.5 325.84,-492.5"/>
+</g>
+<!-- Response&#45;&gt;Ref -->
+<g id="edge5" class="edge">
+<title>Response&#45;&gt;Ref</title>
+<path fill="none" stroke="#476270" d="M216.61,-470.9C250.57,-459.54 295.91,-444.36 334.82,-431.34"/>
+<polygon fill="#476270" stroke="#476270" points="336.19,-434.57 344.56,-428.08 333.97,-427.93 336.19,-434.57"/>
+</g>
+<!-- Response&#45;&gt;RM -->
+<g id="edge3" class="edge">
+<title>Response&#45;&gt;RM</title>
+<path fill="none" stroke="#476270" d="M182.2,-470.81C204.7,-448.1 246.58,-407.55 286.52,-378 301.18,-367.15 317.93,-356.56 333.52,-347.37"/>
+<polygon fill="#476270" stroke="#476270" points="335.65,-350.18 342.53,-342.13 332.13,-344.13 335.65,-350.18"/>
+</g>
+<!-- Reward -->
+<g id="node3" class="node">
+<title>Reward</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M454.52,-256C454.52,-256 346.52,-256 346.52,-256 340.52,-256 334.52,-250 334.52,-244 334.52,-244 334.52,-232 334.52,-232 334.52,-226 340.52,-220 346.52,-220 346.52,-220 454.52,-220 454.52,-220 460.52,-220 466.52,-226 466.52,-232 466.52,-232 466.52,-244 466.52,-244 466.52,-250 460.52,-256 454.52,-256"/>
+<text text-anchor="middle" x="400.52" y="-235.2" font-family="DejaVu Sans" font-size="11.00">Điểm thưởng r(x,y)</text>
+</g>
+<!-- Advantage -->
+<g id="node6" class="node">
+<title>Advantage</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M697.52,-184C697.52,-184 589.52,-184 589.52,-184 583.52,-184 577.52,-178 577.52,-172 577.52,-172 577.52,-158 577.52,-158 577.52,-152 583.52,-146 589.52,-146 589.52,-146 697.52,-146 697.52,-146 703.52,-146 709.52,-152 709.52,-158 709.52,-158 709.52,-172 709.52,-172 709.52,-178 703.52,-184 697.52,-184"/>
+<text text-anchor="middle" x="643.52" y="-168.2" font-family="DejaVu Sans" font-size="11.00">Ước lượng lợi thế A</text>
+<text text-anchor="middle" x="643.52" y="-156.2" font-family="DejaVu Sans" font-size="11.00">(kết hợp GAE)</text>
+</g>
+<!-- Reward&#45;&gt;Advantage -->
+<g id="edge12" class="edge">
+<title>Reward&#45;&gt;Advantage</title>
+<path fill="none" stroke="#476270" d="M458.72,-219.99C492.61,-210.09 535.6,-197.53 571.59,-187.02"/>
+<polygon fill="#476270" stroke="#476270" points="572.92,-190.27 581.54,-184.11 570.96,-183.55 572.92,-190.27"/>
+</g>
+<!-- Value -->
+<g id="node4" class="node">
+<title>Value</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M704.02,-421C704.02,-421 583.02,-421 583.02,-421 577.02,-421 571.02,-415 571.02,-409 571.02,-409 571.02,-397 571.02,-397 571.02,-391 577.02,-385 583.02,-385 583.02,-385 704.02,-385 704.02,-385 710.02,-385 716.02,-391 716.02,-397 716.02,-397 716.02,-409 716.02,-409 716.02,-415 710.02,-421 704.02,-421"/>
+<text text-anchor="middle" x="643.52" y="-400.2" font-family="DejaVu Sans" font-size="11.00">Ước lượng giá trị V(s)</text>
+</g>
+<!-- Value&#45;&gt;Advantage -->
+<g id="edge13" class="edge">
+<title>Value&#45;&gt;Advantage</title>
+<path fill="none" stroke="#476270" d="M643.52,-384.65C643.52,-344.27 643.52,-243.71 643.52,-194.31"/>
+<polygon fill="#476270" stroke="#476270" points="647.02,-194.02 643.52,-184.02 640.02,-194.02 647.02,-194.02"/>
+</g>
+<!-- KL -->
+<g id="node5" class="node">
+<title>KL</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M547.02,-184C547.02,-184 414.02,-184 414.02,-184 408.02,-184 402.02,-178 402.02,-172 402.02,-172 402.02,-158 402.02,-158 402.02,-152 408.02,-146 414.02,-146 414.02,-146 547.02,-146 547.02,-146 553.02,-146 559.02,-152 559.02,-158 559.02,-158 559.02,-172 559.02,-172 559.02,-178 553.02,-184 547.02,-184"/>
+<text text-anchor="middle" x="480.52" y="-168.2" font-family="DejaVu Sans" font-size="11.00">Phạt KL</text>
+<text text-anchor="middle" x="480.52" y="-156.2" font-family="DejaVu Sans" font-size="11.00">Ngăn chính sách lệch đi</text>
+</g>
+<!-- PPO_Loss -->
+<g id="node7" class="node">
+<title>PPO_Loss</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M627.52,-110C627.52,-110 495.52,-110 495.52,-110 489.52,-110 483.52,-104 483.52,-98 483.52,-98 483.52,-84 483.52,-84 483.52,-78 489.52,-72 495.52,-72 495.52,-72 627.52,-72 627.52,-72 633.52,-72 639.52,-78 639.52,-84 639.52,-84 639.52,-98 639.52,-98 639.52,-104 633.52,-110 627.52,-110"/>
+<text text-anchor="middle" x="561.52" y="-94.2" font-family="DejaVu Sans" font-size="11.00">Hàm mất mát PPO</text>
+<text text-anchor="middle" x="561.52" y="-82.2" font-family="DejaVu Sans" font-size="11.00">(cắt ngưỡng + phạt KL)</text>
+</g>
+<!-- KL&#45;&gt;PPO_Loss -->
+<g id="edge14" class="edge">
+<title>KL&#45;&gt;PPO_Loss</title>
+<path fill="none" stroke="#476270" d="M500.96,-145.83C510.84,-137.05 522.85,-126.37 533.56,-116.85"/>
+<polygon fill="#476270" stroke="#476270" points="535.94,-119.42 541.09,-110.16 531.29,-114.19 535.94,-119.42"/>
+</g>
+<!-- Advantage&#45;&gt;PPO_Loss -->
+<g id="edge15" class="edge">
+<title>Advantage&#45;&gt;PPO_Loss</title>
+<path fill="none" stroke="#476270" d="M622.83,-145.83C612.82,-137.05 600.66,-126.37 589.82,-116.85"/>
+<polygon fill="#476270" stroke="#476270" points="592.03,-114.13 582.2,-110.16 587.41,-119.39 592.03,-114.13"/>
+</g>
+<!-- Update -->
+<g id="node8" class="node">
+<title>Update</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M629.02,-36C629.02,-36 494.02,-36 494.02,-36 488.02,-36 482.02,-30 482.02,-24 482.02,-24 482.02,-12 482.02,-12 482.02,-6 488.02,0 494.02,0 494.02,0 629.02,0 629.02,0 635.02,0 641.02,-6 641.02,-12 641.02,-12 641.02,-24 641.02,-24 641.02,-30 635.02,-36 629.02,-36"/>
+<text text-anchor="middle" x="561.52" y="-15.2" font-family="DejaVu Sans" font-size="11.00">Cập nhật Actor và Critic</text>
+</g>
+<!-- PPO_Loss&#45;&gt;Update -->
+<g id="edge16" class="edge">
+<title>PPO_Loss&#45;&gt;Update</title>
+<path fill="none" stroke="#476270" d="M561.52,-71.72C561.52,-63.97 561.52,-54.79 561.52,-46.27"/>
+<polygon fill="#476270" stroke="#476270" points="565.02,-46 561.52,-36 558.02,-46 565.02,-46"/>
+</g>
+<!-- Actor&#45;&gt;Response -->
+<g id="edge2" class="edge">
+<title>Actor&#45;&gt;Response</title>
+<path fill="none" stroke="#476270" d="M330.32,-549.93C295.98,-537.44 254.48,-522.35 221.72,-510.44"/>
+<polygon fill="#476270" stroke="#476270" points="222.88,-507.14 212.29,-507.01 220.49,-513.71 222.88,-507.14"/>
+</g>
+<!-- Actor&#45;&gt;Critic -->
+<!-- Critic&#45;&gt;Value -->
+<g id="edge10" class="edge">
+<title>Critic&#45;&gt;Value</title>
+<path fill="none" stroke="#476270" d="M481.57,-463.93C515.17,-451.5 555.74,-436.48 587.87,-424.59"/>
+<polygon fill="#476270" stroke="#476270" points="589.39,-427.76 597.56,-421.01 586.96,-421.2 589.39,-427.76"/>
+</g>
+<!-- Critic&#45;&gt;Ref -->
+<!-- Ref&#45;&gt;KL -->
+<g id="edge11" class="edge">
+<title>Ref&#45;&gt;KL</title>
+<path fill="none" stroke="#476270" d="M457.59,-377.86C469.87,-368.37 481.82,-356.29 488.52,-342 511.07,-293.85 499.31,-229.93 489.43,-193.87"/>
+<polygon fill="#476270" stroke="#476270" points="492.73,-192.68 486.6,-184.05 486.01,-194.62 492.73,-192.68"/>
+</g>
+<!-- Ref&#45;&gt;RM -->
+<!-- RM&#45;&gt;Reward -->
+<g id="edge9" class="edge">
+<title>RM&#45;&gt;Reward</title>
+<path fill="none" stroke="#476270" d="M391.63,-291.64C392.99,-283.58 394.51,-274.57 395.91,-266.31"/>
+<polygon fill="#476270" stroke="#476270" points="399.37,-266.82 397.58,-256.38 392.47,-265.65 399.37,-266.82"/>
+</g>
+</g>
+</svg>

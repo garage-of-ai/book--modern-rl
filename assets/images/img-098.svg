@@ -1,0 +1,103 @@
+<svg width="836pt" height="373pt"
+ viewBox="0.00 0.00 835.68 372.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 356.84)">
+<title>diagram</title>
+<polygon fill="white" stroke="transparent" points="-15.84,15.84 -15.84,-356.84 819.84,-356.84 819.84,15.84 -15.84,15.84"/>
+<g id="clust1" class="cluster">
+<title>cluster_safe</title>
+<path fill="#e8f5e9" stroke="#4caf50" d="M20,-154C20,-154 240,-154 240,-154 246,-154 252,-160 252,-166 252,-166 252,-321 252,-321 252,-327 246,-333 240,-333 240,-333 20,-333 20,-333 14,-333 8,-327 8,-321 8,-321 8,-166 8,-166 8,-160 14,-154 20,-154"/>
+<text text-anchor="middle" x="130" y="-317.8" font-family="DejaVu Sans" font-size="14.00">Khoảng an toàn: r_t ∈ [1&#45;ε, 1+ε]</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_clip_high</title>
+<path fill="#fff3e0" stroke="#ff9800" d="M272,-8C272,-8 432,-8 432,-8 438,-8 444,-14 444,-20 444,-20 444,-217 444,-217 444,-223 438,-229 432,-229 432,-229 272,-229 272,-229 266,-229 260,-223 260,-217 260,-217 260,-20 260,-20 260,-14 266,-8 272,-8"/>
+<text text-anchor="middle" x="352" y="-213.8" font-family="DejaVu Sans" font-size="14.00">r_t &gt; 1+ε</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_clip_low</title>
+<path fill="#fce4ec" stroke="#e91e63" d="M528,-8C528,-8 686,-8 686,-8 692,-8 698,-14 698,-20 698,-20 698,-217 698,-217 698,-223 692,-229 686,-229 686,-229 528,-229 528,-229 522,-229 516,-223 516,-217 516,-217 516,-20 516,-20 516,-14 522,-8 528,-8"/>
+<text text-anchor="middle" x="607" y="-213.8" font-family="DejaVu Sans" font-size="14.00">r_t &lt; 1&#45;ε</text>
+</g>
+<!-- S1 -->
+<g id="node1" class="node">
+<title>S1</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M232,-302C232,-302 38,-302 38,-302 32,-302 26,-296 26,-290 26,-290 26,-278 26,-278 26,-272 32,-266 38,-266 38,-266 232,-266 232,-266 238,-266 244,-272 244,-278 244,-278 244,-290 244,-290 244,-296 238,-302 232,-302"/>
+<text text-anchor="middle" x="135" y="-281.2" font-family="DejaVu Sans" font-size="11.00">Hạng tử chưa cắt = hạng tử đã cắt</text>
+</g>
+<!-- S2 -->
+<g id="node2" class="node">
+<title>S2</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M198.5,-198C198.5,-198 27.5,-198 27.5,-198 21.5,-198 15.5,-192 15.5,-186 15.5,-186 15.5,-174 15.5,-174 15.5,-168 21.5,-162 27.5,-162 27.5,-162 198.5,-162 198.5,-162 204.5,-162 210.5,-168 210.5,-174 210.5,-174 210.5,-186 210.5,-186 210.5,-192 204.5,-198 198.5,-198"/>
+<text text-anchor="middle" x="113" y="-177.2" font-family="DejaVu Sans" font-size="11.00">Cập nhật gradient bình thường</text>
+</g>
+<!-- S1&#45;&gt;S2 -->
+<!-- H1 -->
+<g id="node3" class="node">
+<title>H1</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M424,-198C424,-198 280,-198 280,-198 274,-198 268,-192 268,-186 268,-186 268,-174 268,-174 268,-168 274,-162 280,-162 280,-162 424,-162 424,-162 430,-162 436,-168 436,-174 436,-174 436,-186 436,-186 436,-192 430,-198 424,-198"/>
+<text text-anchor="middle" x="352" y="-177.2" font-family="DejaVu Sans" font-size="11.00">Hạng tử đã cắt chạm trần</text>
+</g>
+<!-- S1&#45;&gt;H1 -->
+<g id="edge1" class="edge">
+<title>S1&#45;&gt;H1</title>
+<path fill="none" stroke="#476270" d="M252,-229.22C254,-228.88 256,-228.54 258,-228.2"/>
+<polygon fill="#476270" stroke="#476270" points="250.73,-232.98 260,-227.86 249.56,-226.08 250.73,-232.98"/>
+<text text-anchor="middle" x="211" y="-240" font-family="DejaVu Sans" font-size="10.00">&quot;Tăng xác suất hành động tốt&quot;</text>
+</g>
+<!-- L1 -->
+<g id="node6" class="node">
+<title>L1</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M677.5,-198C677.5,-198 536.5,-198 536.5,-198 530.5,-198 524.5,-192 524.5,-186 524.5,-186 524.5,-174 524.5,-174 524.5,-168 530.5,-162 536.5,-162 536.5,-162 677.5,-162 677.5,-162 683.5,-162 689.5,-168 689.5,-174 689.5,-174 689.5,-186 689.5,-186 689.5,-192 683.5,-198 677.5,-198"/>
+<text text-anchor="middle" x="607" y="-177.2" font-family="DejaVu Sans" font-size="11.00">Hạng tử đã cắt chạm sàn</text>
+</g>
+<!-- S1&#45;&gt;L1 -->
+<g id="edge2" class="edge">
+<title>S1&#45;&gt;L1</title>
+<path fill="none" stroke="#476270" d="M252,-280.79C317.22,-277.09 399.31,-268.29 470,-248 474.87,-246.6 489.06,-240.06 506.57,-231.56"/>
+<polygon fill="#476270" stroke="#476270" points="508.55,-234.49 516,-226.96 505.48,-228.2 508.55,-234.49"/>
+<text text-anchor="middle" x="571.5" y="-240" font-family="DejaVu Sans" font-size="10.00">&quot;Giảm xác suất hành động xấu&quot;</text>
+</g>
+<!-- H1&#45;&gt;S1 -->
+<g id="edge3" class="edge">
+<title>H1&#45;&gt;S1</title>
+<path fill="none" stroke="#476270" d="M310.89,-229C302.91,-236.2 294.16,-242.91 285,-248 277.59,-252.12 269.72,-255.75 261.61,-258.96"/>
+<polygon fill="#476270" stroke="#476270" points="260.15,-255.77 252,-262.53 262.59,-262.33 260.15,-255.77"/>
+<text text-anchor="middle" x="383.5" y="-240" font-family="DejaVu Sans" font-size="10.00">&quot;Giảm xuống để quay lại khoảng&quot;</text>
+</g>
+<!-- H2 -->
+<g id="node4" class="node">
+<title>H2</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M391,-125C391,-125 313,-125 313,-125 307,-125 301,-119 301,-113 301,-113 301,-101 301,-101 301,-95 307,-89 313,-89 313,-89 391,-89 391,-89 397,-89 403,-95 403,-101 403,-101 403,-113 403,-113 403,-119 397,-125 391,-125"/>
+<text text-anchor="middle" x="352" y="-104.2" font-family="DejaVu Sans" font-size="11.00">Gradient về 0</text>
+</g>
+<!-- H1&#45;&gt;H2 -->
+<!-- H3 -->
+<g id="node5" class="node">
+<title>H3</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M410.5,-52C410.5,-52 293.5,-52 293.5,-52 287.5,-52 281.5,-46 281.5,-40 281.5,-40 281.5,-28 281.5,-28 281.5,-22 287.5,-16 293.5,-16 293.5,-16 410.5,-16 410.5,-16 416.5,-16 422.5,-22 422.5,-28 422.5,-28 422.5,-40 422.5,-40 422.5,-46 416.5,-52 410.5,-52"/>
+<text text-anchor="middle" x="352" y="-31.2" font-family="DejaVu Sans" font-size="11.00">Ngừng tăng xác suất</text>
+</g>
+<!-- H2&#45;&gt;H3 -->
+<!-- L1&#45;&gt;S1 -->
+<g id="edge4" class="edge">
+<title>L1&#45;&gt;S1</title>
+<path fill="none" stroke="#476270" d="M655.24,-229C657.24,-235.66 656.42,-242.2 651,-248 624.49,-276.37 398.23,-282.38 254.26,-283.3"/>
+<polygon fill="#476270" stroke="#476270" points="261.91,-279.6 252,-283.35 262.09,-286.6 261.91,-279.6"/>
+<text text-anchor="middle" x="730" y="-240" font-family="DejaVu Sans" font-size="10.00">&quot;Tăng lên để quay lại khoảng&quot;</text>
+</g>
+<!-- L2 -->
+<g id="node7" class="node">
+<title>L2</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M646,-125C646,-125 568,-125 568,-125 562,-125 556,-119 556,-113 556,-113 556,-101 556,-101 556,-95 562,-89 568,-89 568,-89 646,-89 646,-89 652,-89 658,-95 658,-101 658,-101 658,-113 658,-113 658,-119 652,-125 646,-125"/>
+<text text-anchor="middle" x="607" y="-104.2" font-family="DejaVu Sans" font-size="11.00">Gradient về 0</text>
+</g>
+<!-- L1&#45;&gt;L2 -->
+<!-- L3 -->
+<g id="node8" class="node">
+<title>L3</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M667,-52C667,-52 547,-52 547,-52 541,-52 535,-46 535,-40 535,-40 535,-28 535,-28 535,-22 541,-16 547,-16 547,-16 667,-16 667,-16 673,-16 679,-22 679,-28 679,-28 679,-40 679,-40 679,-46 673,-52 667,-52"/>
+<text text-anchor="middle" x="607" y="-31.2" font-family="DejaVu Sans" font-size="11.00">Ngừng giảm xác suất</text>
+</g>
+<!-- L2&#45;&gt;L3 -->
+</g>
+</svg>

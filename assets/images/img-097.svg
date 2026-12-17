@@ -1,0 +1,62 @@
+<svg width="1179pt" height="70pt"
+ viewBox="0.00 0.00 1178.68 69.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 53.84)">
+<title>diagram</title>
+<polygon fill="white" stroke="transparent" points="-15.84,15.84 -15.84,-53.84 1162.84,-53.84 1162.84,15.84 -15.84,15.84"/>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M246,-37C246,-37 12,-37 12,-37 6,-37 0,-31 0,-25 0,-25 0,-13 0,-13 0,-7 6,-1 12,-1 12,-1 246,-1 246,-1 252,-1 258,-7 258,-13 258,-13 258,-25 258,-25 258,-31 252,-37 246,-37"/>
+<text text-anchor="middle" x="129" y="-16.2" font-family="DejaVu Sans" font-size="11.00">Actor hiện tại lấy mẫu một lô kinh nghiệm</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M430,-38C430,-38 306,-38 306,-38 300,-38 294,-32 294,-26 294,-26 294,-12 294,-12 294,-6 300,0 306,0 306,0 430,0 430,0 436,0 442,-6 442,-12 442,-12 442,-26 442,-26 442,-32 436,-38 430,-38"/>
+<text text-anchor="middle" x="368" y="-22.2" font-family="DejaVu Sans" font-size="11.00">Critic ước lượng giá trị</text>
+<text text-anchor="middle" x="368" y="-10.2" font-family="DejaVu Sans" font-size="11.00">Tính lợi thế</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#476270" d="M258.21,-19C266.9,-19 275.51,-19 283.87,-19"/>
+<polygon fill="#476270" stroke="#476270" points="283.92,-22.5 293.92,-19 283.92,-15.5 283.92,-22.5"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M656,-37C656,-37 490,-37 490,-37 484,-37 478,-31 478,-25 478,-25 478,-13 478,-13 478,-7 484,-1 490,-1 490,-1 656,-1 656,-1 662,-1 668,-7 668,-13 668,-13 668,-25 668,-25 668,-31 662,-37 656,-37"/>
+<text text-anchor="middle" x="573" y="-16.2" font-family="DejaVu Sans" font-size="11.00">Cập nhật Actor bằng PPO&#45;Clip</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#476270" d="M442,-19C450.33,-19 458.95,-19 467.59,-19"/>
+<polygon fill="#476270" stroke="#476270" points="467.73,-22.5 477.73,-19 467.73,-15.5 467.73,-22.5"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M869,-37C869,-37 716,-37 716,-37 710,-37 704,-31 704,-25 704,-25 704,-13 704,-13 704,-7 710,-1 716,-1 716,-1 869,-1 869,-1 875,-1 881,-7 881,-13 881,-13 881,-25 881,-25 881,-31 875,-37 869,-37"/>
+<text text-anchor="middle" x="792.5" y="-16.2" font-family="DejaVu Sans" font-size="11.00">Đồng thời huấn luyện Critic</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#476270" d="M668.13,-19C676.54,-19 685.07,-19 693.5,-19"/>
+<polygon fill="#476270" stroke="#476270" points="693.74,-22.5 703.74,-19 693.74,-15.5 693.74,-22.5"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf4f8" stroke="#7196a8" d="M1135,-37C1135,-37 929,-37 929,-37 923,-37 917,-31 917,-25 917,-25 917,-13 917,-13 917,-7 923,-1 929,-1 929,-1 1135,-1 1135,-1 1141,-1 1147,-7 1147,-13 1147,-13 1147,-25 1147,-25 1147,-31 1141,-37 1135,-37"/>
+<text text-anchor="middle" x="1032" y="-16.2" font-family="DejaVu Sans" font-size="11.00">Chuyển sang vòng lấy mẫu tiếp theo</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#476270" d="M881.26,-19C889.62,-19 898.2,-19 906.81,-19"/>
+<polygon fill="#476270" stroke="#476270" points="906.93,-22.5 916.93,-19 906.93,-15.5 906.93,-22.5"/>
+</g>
+</g>
+</svg>
